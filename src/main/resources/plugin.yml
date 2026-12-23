@@ -1,0 +1,12 @@
+name: FakeSlots
+version: 1.0.0
+main: pl.fakeslots.FakeSlots
+api-version: '1.21'
+commands:
+  fakeslots:
+    description: Liczba graczy na liscie serwerow
+    usage: "/fakeslots online <liczba> | plus <liczba> | max <liczba> | off"
+    permission: fakeslots.admin
+permissions:
+  fakeslots.admin:
+    default: op
